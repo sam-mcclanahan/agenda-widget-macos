@@ -2,6 +2,24 @@
 
 Agenda Widget shows upcoming calendar events on the macOS desktop and in Notification Center. Choose all calendars or select a different set for each widget. Agenda shows up to three events, and Agenda Overview shows up to four. Ongoing events remain visible until they end.
 
+## Install
+
+Agenda Widget runs on Apple silicon and Intel Macs with macOS 14 or later.
+
+### Homebrew
+
+```sh
+brew install --cask sam-mcclanahan/agenda-widget/agenda-widget
+```
+
+### Direct download
+
+[Download Agenda Widget v0.3.0 for macOS (.dmg)](https://github.com/sam-mcclanahan/agenda-widget-macos/releases/download/v0.3.0/AgendaWidget-v0.3.0.dmg). Open the disk image, drag **Agenda Widget** to **Applications**, then eject the disk image.
+
+### After installation
+
+Open **Agenda Widget** from **Applications**, choose **Connect Calendar**, and approve calendar access. In **Edit Widgets**, search for **Agenda Widget** and add **Agenda** or **Agenda Overview**. Right-click the placed widget and choose **Edit Widget** to select its calendars.
+
 ## Build from source
 
 The deployment target is macOS 14. The project builds with Xcode 27.2.
