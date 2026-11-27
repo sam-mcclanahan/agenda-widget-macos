@@ -52,6 +52,10 @@ Both sizes group upcoming events by day, with calendar-colored markers and time 
 
 WidgetKit controls refresh timing. Agenda requests a new timeline after 30 minutes or at midnight, whichever comes first. You can also open Agenda Widget and click **Refresh Widget** to request an update. If you previously declined access, enable it under **System Settings → Privacy & Security → Calendars**.
 
+## Feedback
+
+[Open a GitHub issue](https://github.com/sam-mcclanahan/agenda-widget-macos/issues) to report a problem or suggest an improvement. For a bug, include your macOS version, widget size, what you expected, and what happened. Fictional event and calendar names are enough to describe the problem.
+
 ## License
 
 [MIT License](LICENSE)
