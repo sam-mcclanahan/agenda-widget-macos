@@ -1,0 +1,16 @@
+{
+  "fill" : {
+    "automatic-gradient" : "extended-srgb:0.18824,0.18039,0.46275,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "Agenda Rows.png", "name" : "Teal and violet agenda rows" },
+        { "image-name" : "Binding.png", "name" : "Calendar binding" },
+        { "image-name" : "Calendar Page.png", "name" : "Calendar page" }
+      ],
+      "name" : "Calendar"
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}
