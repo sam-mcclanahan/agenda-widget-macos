@@ -2,6 +2,8 @@
 
 Agenda Widget shows upcoming calendar events on the macOS desktop and in Notification Center. Choose all calendars or select a different set for each widget. Agenda shows up to three events, and Agenda Overview shows up to four. Ongoing events remain visible until they end.
 
+![Small Agenda and medium Agenda Overview widgets showing an all-day travel event today and two timed events tomorrow, grouped by day and marked with calendar colors.](docs/images/agenda-widgets.png)
+
 ## Install
 
 Agenda Widget runs on Apple silicon and Intel Macs with macOS 14 or later.
@@ -12,13 +14,19 @@ Agenda Widget runs on Apple silicon and Intel Macs with macOS 14 or later.
 brew install --cask sam-mcclanahan/agenda-widget/agenda-widget
 ```
 
+### CaskHub
+
+In **CaskHub → Taps → Add Tap**, enter `sam-mcclanahan/agenda-widget`. Open the tap, choose **Install** on the **Agenda Widget** card, and confirm when prompted.
+
 ### Direct download
 
 [Download Agenda Widget v0.3.0 for macOS (.dmg)](https://github.com/sam-mcclanahan/agenda-widget-macos/releases/download/v0.3.0/AgendaWidget-v0.3.0.dmg). Open the disk image, drag **Agenda Widget** to **Applications**, then eject the disk image.
 
 ### After installation
 
-Open **Agenda Widget** from **Applications**, choose **Connect Calendar**, and approve calendar access. In **Edit Widgets**, search for **Agenda Widget** and add **Agenda** or **Agenda Overview**. Right-click the placed widget and choose **Edit Widget** to select its calendars.
+Open **Agenda Widget** from **Applications**, choose **Connect Calendar**, and approve calendar access. macOS requires full Calendar access to read events. Agenda Widget reads them locally and makes no calendar changes.
+
+In **Edit Widgets**, search for **Agenda Widget** and add **Agenda** or **Agenda Overview**. Right-click the placed widget and choose **Edit Widget** to select its calendars.
 
 ## Build from source
 
@@ -40,7 +48,7 @@ open "DerivedData/Build/Products/Debug/Agenda Widget.app"
 
 ## Calendar access and refresh
 
-EventKit requires full Calendar permission to read events. Both sizes group upcoming events by day, with calendar-colored markers and time ranges. Agenda shows up to three events and Agenda Overview shows up to four. All Calendars includes event calendars available through macOS Calendar. Agenda performs no calendar writes. The widget gallery uses sample events.
+Both sizes group upcoming events by day, with calendar-colored markers and time ranges. Agenda shows up to three events and Agenda Overview shows up to four. All Calendars includes event calendars available through macOS Calendar. The widget gallery uses sample events.
 
 WidgetKit controls refresh timing. Agenda requests a new timeline after 30 minutes or at midnight, whichever comes first. You can also open Agenda Widget and click **Refresh Widget** to request an update. If you previously declined access, enable it under **System Settings → Privacy & Security → Calendars**.
 
